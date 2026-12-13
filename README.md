@@ -1,5 +1,11 @@
 # Astro Starter Kit: Basics
 
+## What this exercise contains
+
+The root [Astro page](src/pages/index.astro) renders an empty `<main>` inside [Layout.astro](src/layouts/Layout.astro), so a blank body is expected in the current exercise. The Sass scaffold lives under [src/assets/styles](src/assets/styles/), with separate entry, variable, mixin and normalization files. Do not mistake the upstream starter screenshot below for this repository's output.
+
+For a local check, run `npm ci`, then `npm run dev`. Use `npm run build` to check that this scaffold compiles.
+
 ```
 npm create astro@latest -- --template basics
 ```
