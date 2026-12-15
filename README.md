@@ -1,3 +1,9 @@
+## Check the build, not just hot reload
+
+The homepage imports an Astro layout. Run `npm run build` before previewing it with `npm run preview`; confirm the homepage opens in the built version after changing the layout. These commands are defined in the project manifest.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 # Astro Starter Kit: Basics
 
 ```
