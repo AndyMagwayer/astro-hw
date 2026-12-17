@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Check where layout children render
+
+[index.astro](src/pages/index.astro) wraps its route content in the shared layout. The current [Layout.astro](src/layouts/Layout.astro) has an empty `<body>` with no default slot, so markup passed as children has nowhere to render. If adding a section to this scaffold, verify the slot contract before debugging its CSS.
