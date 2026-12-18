@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Find the layout font requests
+
+[Layout.astro](src/layouts/Layout.astro) requests Playfair and Poppins from Google Fonts in the document head. The Google connections are separate from the local Sass scaffold. For an offline experiment, inspect the generated head and font requests rather than treating an empty route body as a font-load failure.
