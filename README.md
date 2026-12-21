@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Use the Sass entry rather than an isolated helper
+
+[main.scss](src/assets/styles/main.scss) imports variables and mixins before the normalization and general layers. When proving a partial works in a preview, connect the entry file to the layout instead of loading a helper partial as if it were a standalone stylesheet.
