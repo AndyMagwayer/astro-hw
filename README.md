@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Customize document metadata
+
+The required `title` prop in [Layout.astro](src/layouts/Layout.astro) supplies the browser-tab title, but the meta description is a fixed starter value. When this practice scaffold grows into multiple pages, pass a meaningful title from each route and review the description separately; changing the title alone cannot customize the description. Inspect the generated document head in a built preview.
